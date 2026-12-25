@@ -311,7 +311,7 @@ const SEED = {
 ================================================================ */
 const STAGES = ["Pre-seed", "Seed", "Series A", "Series B", "Series C+"];
 // Bumped by the weekly benchmark-refresh agent every Monday — keep the YYYY-MM-DD format.
-const BENCHMARKS_UPDATED = "2026-11-23";
+const BENCHMARKS_UPDATED = "2026-12-25";
 
 const INDIA_SECTORS = {
   "Fintech (India)": {
@@ -324,11 +324,11 @@ const INDIA_SECTORS = {
       "Series B": { round: [120, 200, 350], post: [550, 1000, 1700], mult: [6, 10, 15] },
       "Series C+": { round: [250, 400, 700], post: [1300, 2500, 5000], mult: [4, 7, 10] },
     },
-    comps: [["PB Fintech (Policybazaar)", "~5.8x rev"], ["Paytm", "~10x rev"], ["Zaggle", "~0.8x rev"], ["MobiKwik", "~0.9x rev"]],
+    comps: [["PB Fintech (Policybazaar)", "~6.9x rev"], ["Paytm", "~9.2x rev"], ["Zaggle", "~0.8x rev"], ["MobiKwik", "~0.9x rev"]],
     deals: [
       ["PhonePe / Walmart-led round", "2023", "$12B pre-money"],
       ["Juspay Series D follow-on / WestBridge", "2026", "$50M @ ~$1.2B"],
-      ["Navi / Prosus", "2026", "$100M @ ~$1.3B (reported)"],
+      ["Navi Series B / Elevation, Prosus", "2026", "$100M @ ~$1.5B post (reported; Nov Prosus tranche ~$1.3B)"],
       ["Fintech Cloud / Indiabulls (70%, all-stock)", "2026", "₹1,050 Cr, ₹1,500 Cr for 100%, ~11x FY26 gross rev"],
     ],
   },
@@ -342,7 +342,7 @@ const INDIA_SECTORS = {
       "Series B": { round: [80, 160, 280], post: [450, 800, 1400], mult: [8, 12, 18] },
       "Series C+": { round: [160, 300, 550], post: [1000, 2000, 4000], mult: [6, 9, 14] },
     },
-    comps: [["Freshworks", "~2.7x rev"], ["Newgen Software", "~3x rev"], ["RateGain", "~3.1x rev"], ["Zoho", "private, profitable — no quoted multiple"]],
+    comps: [["Freshworks", "~2.2x rev"], ["Newgen Software", "~2.6x rev"], ["RateGain", "~2.3x rev"], ["Zoho", "private, profitable — no quoted multiple"]],
     deals: [
       ["Whatfix Series E", "2024", "$125M @ ~$900M"],
       ["LeadSquared unicorn round", "2022", "~$1B, ~20x ARR (peak-cycle marker)"],
@@ -359,7 +359,7 @@ const INDIA_SECTORS = {
       "Series B": { round: [70, 130, 220], post: [400, 700, 1200], mult: [2, 3, 5] },
       "Series C+": { round: [130, 250, 450], post: [900, 1800, 3000], mult: [1.5, 2.5, 4] },
     },
-    comps: [["Nykaa", "~9.3x rev"], ["Vedant Fashions (Manyavar)", "~7.7x rev (profitable premium)"], ["Honasa (Mamaearth)", "~6.1x rev"], ["FirstCry", "~1.1x rev"]],
+    comps: [["Nykaa", "~9.6x rev"], ["Vedant Fashions (Manyavar)", "~7.9x rev (profitable premium)"], ["Honasa (Mamaearth)", "~6.7x rev"], ["FirstCry", "~1.1x rev"]],
     deals: [
       ["Minimalist / HUL", "2025", "~₹2,955 Cr, ~6x rev"],
       ["Yoga Bar / ITC (remaining 52.5%)", "2026", "₹645 Cr, ~₹1,229 Cr for 100%, ~2.7x FY26 rev"],
@@ -369,7 +369,7 @@ const INDIA_SECTORS = {
   },
   "Consumer internet & marketplaces (India)": {
     basis: "EV / net revenue",
-    note: "Priced on net revenue and take rate, never GMV; liquidity and purchase frequency drive the premium. Quick commerce has de-rated hard (Swiggy ~1.6x, Zepto's shelved-IPO marks ~1.1–1.3x) and now sits near the bottom of the late-stage band.",
+    note: "Priced on net revenue and take rate, never GMV; liquidity and purchase frequency drive the premium. Quick commerce has de-rated hard (Swiggy ~1.9x, Zepto's shelved-IPO marks ~1.1–1.3x) and now sits near the bottom of the late-stage band.",
     stages: {
       "Pre-seed": { round: [2, 4, 9], post: [12, 28, 50], mult: null },
       "Seed": { round: [8, 16, 35], post: [40, 90, 180], mult: [8, 15, 25] },
@@ -377,7 +377,7 @@ const INDIA_SECTORS = {
       "Series B": { round: [120, 250, 450], post: [600, 1200, 2200], mult: [4, 8, 12] },
       "Series C+": { round: [300, 550, 1000], post: [1500, 3000, 6000], mult: [1.5, 4, 8] },
     },
-    comps: [["Eternal (Zomato + Blinkit)", "~4.3x rev (gross, inventory-led Blinkit)"], ["IndiaMART", "~3.8x rev"], ["ixigo", "~5x rev"], ["Swiggy", "~1.6x rev"]],
+    comps: [["Eternal (Zomato + Blinkit)", "~4.8x rev (gross, inventory-led Blinkit)"], ["IndiaMART", "~3.4x rev"], ["ixigo", "~4.4x rev"], ["Swiggy", "~1.9x rev"]],
     deals: [
       ["Zepto pre-IPO round", "2026", "~₹1,000 Cr @ ~$4.5B (down from $7B)"],
       ["Zetwerk IPO", "2026", "₹25,583 Cr @ upper band, ~1.6x FY26 rev"],
@@ -399,7 +399,7 @@ const INDIA_SECTORS = {
       "Series B": { round: [100, 250, 700], post: [600, 1500, 3500], mult: { pb: [1.3, 2.3, 4], pAum: [0.4, 0.9, 1.8] } },
       "Series C+": { round: [250, 1000, 2800], post: [3000, 9000, 25000], mult: { pb: [1.3, 2.5, 5], pAum: [0.3, 0.8, 2.8] } },
     },
-    comps: [["Bajaj Finance", "~5.6x P/B · ~1.2x AUM"], ["Cholamandalam", "~4.6x P/B · ~0.6x AUM"], ["Shriram Finance", "~2.1x P/B · ~0.7x AUM"], ["Five-Star Business Finance", "~1.6x P/B · ~0.9x AUM"], ["Home First", "~2.4x P/B · ~0.6x AUM"]],
+    comps: [["Bajaj Finance", "~5.4x P/B · ~1.2x AUM"], ["Cholamandalam", "~4.4x P/B · ~0.6x AUM"], ["Shriram Finance", "~1.8x P/B · ~0.6x AUM"], ["Five-Star Business Finance", "~1.3x P/B · ~0.7x AUM"], ["Home First", "~2.2x P/B · ~0.5x AUM"]],
     deals: [
       ["KreditBee Series E", "2026", "$280M @ $1.5B, ~1x AUM"],
       ["OnEMI (Kissht) IPO → preferential issue", "2026", "IPO ₹2,881 Cr post (~1.4x post-money book); Sep ₹832 Cr pref. @ ₹314/sh, ~0.8x AUM at market"],
@@ -411,7 +411,7 @@ const INDIA_SECTORS = {
     metrics: [
       { key: "pb", label: "P / Book", driver: "bookValue", onBook: true },
     ],
-    note: "A small finance bank licence needs ₹200 Cr minimum paid-up capital, so there is no seed-stage entry. Priced on P/B against listed SFBs (median ~1.3x; Equitas and Jana now below book) and large private banks (~1.8–2.3x); deposit franchise, CASA share and asset quality move the multiple.",
+    note: "A small finance bank licence needs ₹200 Cr minimum paid-up capital, so there is no seed-stage entry. Priced on P/B against listed SFBs (median ~1.2x; Equitas and Jana below book) and large private banks (~1.8–2.3x); deposit franchise, CASA share and asset quality move the multiple.",
     compsNote: "Listed Indian banks — price / book value",
     stages: {
       "Pre-seed": null,
@@ -420,7 +420,7 @@ const INDIA_SECTORS = {
       "Series B": { round: [150, 400, 1000], post: [1000, 2500, 5000], mult: { pb: [0.9, 1.8, 3] } },
       "Series C+": { round: [300, 950, 2000], post: [2000, 4300, 9000], mult: { pb: [0.9, 2, 4] } },
     },
-    comps: [["AU Small Finance Bank", "~3.4x P/B"], ["Ujjivan SFB", "~1.6x P/B"], ["Equitas SFB", "~1x P/B"], ["Jana SFB", "~0.9x P/B"], ["HDFC Bank (anchor)", "~2.2x P/B"]],
+    comps: [["AU Small Finance Bank", "~3.3x P/B"], ["Ujjivan SFB", "~1.4x P/B"], ["Equitas SFB", "~0.9x P/B"], ["Jana SFB", "~0.8x P/B"], ["HDFC Bank (anchor)", "~2.2x P/B"]],
     deals: [
       ["slice Small Finance Bank", "2026", "$100M @ ~$450M (down ~68%), ~2.4x post-money book"],
       ["Unity SFB stake sale (sought)", "2025", "$800–900M ask, ~3.8x book — not closed"],
